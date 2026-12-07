@@ -64,6 +64,10 @@ plan that falls apart at scale.
 - Run as a user that can read the data dictionary and performance views (`/ as sysdba` works).
 - Database names and values in examples are fictional lab values.
 
+## Testing
+
+Syntax and logic reviewed manually against the documented dictionary and AWR/ASH views. The SQL has not been executed against a live Oracle instance, and the plan examples in `docs/plan-analysis-example.md` are illustrative lab output, not captured results.
+
 ## Safety notes
 
 - Everything here is read-only. No DML, no DDL, nothing that changes the database.
